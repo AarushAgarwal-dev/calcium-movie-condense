@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Editor / tooling
+.claude/
+.vscode/
+.idea/
+
+# OS junk
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# Data and generated output — keep movies and rendered figures out of git.
+# (The tracked examples/demo_*.png are force-added; see below.)
+*.tif
+*.tiff
+*.mp4
+*.avi
+*.mov
+*.npy
+movie_summary.png
+movie_tcc.png
+tcc_single.png
+composite.png
+examples/synthetic_calcium.tif
